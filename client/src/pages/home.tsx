@@ -232,7 +232,7 @@ export default function Home() {
             Takoyakoi
           </h1>
           <p className="text-2xl sm:text-3xl lg:text-4xl text-white/95 mb-8 font-medium font-serif">
-            Love at First Bite
+            Tikman Ang Sarap ni Ivan
           </p>
           <p className="text-lg sm:text-xl text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
             Experience authentic Japanese takoyaki crafted with love and the finest ingredients. Every ball tells a story of tradition and flavor.
