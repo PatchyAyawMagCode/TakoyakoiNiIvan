@@ -2,59 +2,59 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
+/* LIGHT MODE - Warm Japanese Takoyaki Theme */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
   --opaque-button-border-intensity: -8;
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
-  --background: 45 100% 96.86%;
-  --foreground: 38.18 53.23% 24.31%;
-  --border: 44.21 26.76% 86.08%;
-  --card: 47.14 87.5% 96.86%;
-  --card-foreground: 38.18 53.23% 24.31%;
-  --card-border: 44.21 30% 90%;
-  --sidebar: 180 6.67% 97.06%;
-  --sidebar-foreground: 38.18 53.23% 24.31%;
-  --sidebar-border: 205 25% 90.59%;
-  --sidebar-primary: 38.23 87.6% 74.71%;
-  --sidebar-primary-foreground: 39.27 43.31% 24.9%;
-  --sidebar-accent: 211.58 51.35% 92.75%;
-  --sidebar-accent-foreground: 38.23 87.6% 40%;
-  --sidebar-ring: 38.23 87.6% 74.71%;
+  --background: 45 100% 97%;
+  --foreground: 14 26% 19%;
+  --border: 45 50% 88%;
+  --card: 45 100% 95%;
+  --card-foreground: 14 26% 19%;
+  --card-border: 45 50% 90%;
+  --sidebar: 45 100% 97%;
+  --sidebar-foreground: 14 26% 19%;
+  --sidebar-border: 45 50% 88%;
+  --sidebar-primary: 14 80% 47%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 45 100% 95%;
+  --sidebar-accent-foreground: 14 80% 47%;
+  --sidebar-ring: 14 80% 47%;
   --popover: 0 0% 100%;
-  --popover-foreground: 38.18 53.23% 24.31%;
-  --popover-border: 44.21 26.76% 92%;
-  --primary: 38.23 87.6% 74.71%;
-  --primary-foreground: 39.27 43.31% 24.9%;
-  --secondary: 39.27 43.31% 24.9%;
-  --secondary-foreground: 39.75 86.96% 81.96%;
-  --muted: 38.4 60.98% 91.96%;
-  --muted-foreground: 38.18 53.23% 24.31%;
-  --accent: 74.4 39.68% 87.65%;
-  --accent-foreground: 91.43 10.55% 39.02%;
-  --destructive: 0.49 54.19% 55.49%;
+  --popover-foreground: 14 26% 19%;
+  --popover-border: 45 50% 90%;
+  --primary: 14 80% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 14 27% 29%;
+  --secondary-foreground: 45 100% 95%;
+  --muted: 45 100% 95%;
+  --muted-foreground: 14 15% 45%;
+  --accent: 14 91% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
-  --input: 44.21 26.76% 86.08%;
-  --ring: 39.27 43.31% 24.9%;
-  --chart-1: 38.23 87.6% 50%;
-  --chart-2: 8 85% 55%;
-  --chart-3: 28 90% 48%;
-  --chart-4: 18 88% 45%;
-  --chart-5: 350 75% 52%;
-  --font-sans: 'Lora', serif;
-  --font-serif: 'Geist', sans-serif;
+  --input: 45 50% 88%;
+  --ring: 14 80% 47%;
+  --chart-1: 14 80% 47%;
+  --chart-2: 14 91% 40%;
+  --chart-3: 14 27% 29%;
+  --chart-4: 45 100% 75%;
+  --chart-5: 30 90% 50%;
+  --font-sans: 'Poppins', sans-serif;
+  --font-serif: 'Noto Sans JP', sans-serif;
   --font-mono: 'Space Grotesk', sans-serif;
   --radius: 0.875rem;
-  --shadow-2xs: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00), 0px 1px 2px -1px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00), 0px 1px 2px -1px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00), 0px 2px 4px -1px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00), 0px 4px 6px -1px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00), 0px 8px 10px -1px hsl(38.23 87.6% 74.71% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(38.23 87.6% 74.71% / 0.00);
+  --shadow-2xs: 0px 1px 2px 0px rgba(62, 39, 35, 0.05);
+  --shadow-xs: 0px 1px 3px 0px rgba(62, 39, 35, 0.08);
+  --shadow-sm: 0px 2px 4px 0px rgba(62, 39, 35, 0.08), 0px 1px 2px -1px rgba(62, 39, 35, 0.08);
+  --shadow: 0px 4px 6px -1px rgba(62, 39, 35, 0.1), 0px 2px 4px -1px rgba(62, 39, 35, 0.06);
+  --shadow-md: 0px 6px 12px -2px rgba(62, 39, 35, 0.12), 0px 3px 6px -2px rgba(62, 39, 35, 0.08);
+  --shadow-lg: 0px 10px 20px -4px rgba(62, 39, 35, 0.15), 0px 4px 8px -2px rgba(62, 39, 35, 0.08);
+  --shadow-xl: 0px 20px 30px -6px rgba(62, 39, 35, 0.18), 0px 8px 12px -4px rgba(62, 39, 35, 0.10);
+  --shadow-2xl: 0px 25px 50px -12px rgba(62, 39, 35, 0.25);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
@@ -93,48 +93,48 @@
   --opaque-button-border-intensity: 9;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
-  --background: 0 0% 0%;
-  --foreground: 200 6.67% 91.18%;
-  --border: 210 5.26% 14.9%;
-  --card: 228 9.8% 10%;
-  --card-foreground: 0 0% 85.1%;
-  --card-border: 210 5.26% 16%;
-  --sidebar: 228 9.8% 10%;
-  --sidebar-foreground: 0 0% 85.1%;
-  --sidebar-border: 205.71 15.79% 26.08%;
-  --sidebar-primary: 203.87 88.28% 53.14%;
+  --background: 14 26% 10%;
+  --foreground: 45 100% 95%;
+  --border: 14 20% 20%;
+  --card: 14 26% 15%;
+  --card-foreground: 45 100% 95%;
+  --card-border: 14 20% 22%;
+  --sidebar: 14 26% 15%;
+  --sidebar-foreground: 45 100% 95%;
+  --sidebar-border: 14 20% 20%;
+  --sidebar-primary: 14 80% 47%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 205.71 70% 7.84%;
-  --sidebar-accent-foreground: 203.77 87.6% 52.55%;
-  --sidebar-ring: 203.87 88.28% 53.14%;
-  --popover: 0 0% 0%;
-  --popover-foreground: 200 6.67% 91.18%;
-  --popover-border: 210 5.26% 12%;
-  --primary: 203.77 87.6% 52.55%;
+  --sidebar-accent: 14 26% 20%;
+  --sidebar-accent-foreground: 14 80% 65%;
+  --sidebar-ring: 14 80% 47%;
+  --popover: 14 26% 12%;
+  --popover-foreground: 45 100% 95%;
+  --popover-border: 14 20% 18%;
+  --primary: 14 80% 55%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 195 15.38% 94.9%;
-  --secondary-foreground: 210 25% 7.84%;
-  --muted: 0 0% 9.41%;
-  --muted-foreground: 210 3.39% 46.27%;
-  --accent: 205.71 70% 7.84%;
-  --accent-foreground: 203.77 87.6% 52.55%;
-  --destructive: 356.3 90.56% 54.31%;
+  --secondary: 14 27% 35%;
+  --secondary-foreground: 45 100% 95%;
+  --muted: 14 26% 20%;
+  --muted-foreground: 45 20% 65%;
+  --accent: 14 91% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
-  --input: 207.69 27.66% 18.43%;
-  --ring: 203.87 88.28% 53.14%;
-  --chart-1: 203.87 88.28% 53.14%;
-  --chart-2: 159.78 100% 36.08%;
-  --chart-3: 42.03 92.83% 56.27%;
-  --chart-4: 147.14 78.5% 41.96%;
-  --chart-5: 341.49 75.2% 50.98%;
-  --shadow-2xs: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00), 0px 1px 2px -1px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00), 0px 1px 2px -1px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00), 0px 2px 4px -1px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00), 0px 4px 6px -1px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00), 0px 8px 10px -1px hsl(203.87 88.28% 53.14% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(203.87 88.28% 53.14% / 0.00);
+  --input: 14 20% 20%;
+  --ring: 14 80% 55%;
+  --chart-1: 14 80% 55%;
+  --chart-2: 14 91% 50%;
+  --chart-3: 14 27% 40%;
+  --chart-4: 45 100% 80%;
+  --chart-5: 30 90% 60%;
+  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.3);
+  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0px 2px 4px 0px rgba(0, 0, 0, 0.4), 0px 1px 2px -1px rgba(0, 0, 0, 0.3);
+  --shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.5), 0px 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0px 6px 12px -2px rgba(0, 0, 0, 0.6), 0px 3px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0px 10px 20px -4px rgba(0, 0, 0, 0.7), 0px 4px 8px -2px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0px 20px 30px -6px rgba(0, 0, 0, 0.8), 0px 8px 12px -4px rgba(0, 0, 0, 0.6);
+  --shadow-2xl: 0px 25px 50px -12px rgba(0, 0, 0, 0.9);
 
 /* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
@@ -172,6 +172,21 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-up {
+    animation: fade-up 0.6s ease-out;
   }
 }
 
